@@ -1,79 +1,71 @@
-# Pet Shop – Banho e Tosa
+# Pet Shop — Banho e Tosa
 
-Aplicativo para gerenciamento de atendimentos de banho e tosa em um pet shop. O sistema permite cadastrar tutores e animais, escolher serviços por pet, considerar o porte do animal e calcular o valor total do atendimento.
+**Disciplina:** Análise e Projeto de Sistemas
 
-**Disciplina:** Análise e Projeto de Sistemas  
-**Integrantes:** Samyra e Arthur Araújo
+**Integrantes:**
+- Symon Mendes
+- Arthur Araújo
 
-## Visão geral
+## Descrição do projeto
 
-O aplicativo organiza o fluxo de atendimento do pet shop, desde a criação da conta e o login até o cadastro dos pets, agendamento simulado via PIX e consulta dos atendimentos realizados.
+Aplicativo Android para gerenciamento de um pet shop especializado em banho e tosa. O sistema permite cadastrar tutores e seus animais, registrar os serviços solicitados, calcular os valores dos atendimentos, acompanhar as retiradas, realizar pagamentos simulados e consultar os atendimentos registrados.
 
-[Tela inicial do aplicativo](Media/Media/telaInicial.jpg)
+O sistema considera o porte de cada animal para calcular o preço dos serviços, incluindo banho, tosa, hidratação e pacote completo.
+
+## Interface inicial
+
+![Tela inicial do aplicativo](MediaReadme/telaInicial.jpg)
 
 ## Casos de uso
 
 ### 1. Criar conta de atendente
 
-- Cadastro de novos atendentes.
-- Validação dos dados obrigatórios.
+![Cadastro de atendente](MediaReadme/CriarContaAtendente.jpg)
 
-[Tela de criação de conta](Media/Media/CriarContaAtendente.jpg)
+- Permite cadastrar um atendente com nome, e-mail e senha.
+- Valida os dados informados e impede o cadastro de e-mails já utilizados.
 
-### 2. Fazer login de atendente
+### 2. Realizar login
 
-- Autenticação com usuário e senha.
-- Acesso às funções principais do sistema.
+![Login de atendente](MediaReadme/fazerLoginAtendente.jpg)
 
-[Tela de login do atendente](Media/Media/fazerLoginAtendente.jpg)
+- Autentica o atendente por meio de e-mail e senha.
+- Após a validação das credenciais, direciona o usuário à tela inicial.
 
 ### 3. Registrar atendimento
 
-- Cadastro do tutor, animal, porte e serviços.
-- Cálculo do valor conforme os dados informados.
+![Formulário de recebimento](MediaReadme/registroAtendimento1.jpg)
 
-[Registro do atendimento](Media/Media/registroAtendimento1.jpg)
+![Registro do atendimento](MediaReadme/registroAtendimento2.jpg)
 
-[Detalhes do atendimento](Media/Media/registroAtendimento2.jpg)
+- Permite cadastrar os dados do tutor e adicionar um ou mais animais.
+- Possibilita selecionar o porte e os serviços desejados para cada animal.
+- Calcula os preços individuais e o valor total, aplicando o desconto de 10% previsto no método extra.
 
-### 4. Confirmar retirada do animal
+### 4. Registrar retirada de animal
 
-- Confirmação de retirada após o atendimento.
-- Atualização de status do serviço.
+![Confirmação da retirada](MediaReadme/confirmarRetirada1.jpg)
 
-[Confirmação da retirada](Media/Media/confirmarRetirada1.jpg)
+![Retirada registrada](MediaReadme/ConfirmarRetirada2.jpg)
 
-[Retirada confirmada](Media/Media/confirmarRetirada2.jpg)
+- Apresenta os animais que ainda estão no estabelecimento.
+- Solicita confirmação antes de registrar a retirada.
+- Registra a data e a hora e atualiza a situação do animal.
 
-### 5. Realizar pagamento via PIX
+### 5. Realizar pagamento simulado
 
-- Exibição do valor total do atendimento.
-- Simulação da confirmação do pagamento.
+![Geração do código PIX](MediaReadme/pagamento1.jpg)
 
-[Tela de pagamento PIX](Media/Media/pagamento1.jpg)
+![Confirmação do pagamento](MediaReadme/pagamento2.jpg)
 
-[Pagamento confirmado](Media/Media/pagamento2.jpg)
+- Apresenta os atendimentos com pagamentos pendentes.
+- Gera um código PIX fictício associado ao atendimento selecionado.
+- Simula a confirmação do pagamento após uma contagem de cinco segundos.
 
 ### 6. Consultar atendimentos
 
-- Listagem dos atendimentos cadastrados.
-- Consulta das informações e dos valores.
+![Atendimentos registrados](MediaReadme/consultarAtendimentos.jpg)
 
-[Consulta de atendimentos](Media/Media/consultarAtendimentos.jpg)
-
-## Serviços e regras principais
-
-- Banho, tosa, hidratação e pacote completo.
-- Valor calculado conforme o porte do animal e os serviços escolhidos.
-- Aplicação de desconto de 10% por animal, conforme a regra implementada no sistema.
-
-## Estrutura do projeto
-
-O projeto contém as telas do aplicativo, as classes responsáveis pelo cadastro e cálculo dos atendimentos e os recursos visuais utilizados na interface.
-
-## Como executar
-
-1. Abra o projeto em uma IDE compatível com Kotlin e Android.
-2. Aguarde a sincronização das dependências.
-3. Execute o aplicativo em um emulador ou dispositivo Android.
-4. Utilize as telas de cadastro, login e atendimento para testar os fluxos descritos acima.
+- Apresenta a lista de atendimentos cadastrados.
+- Permite consultar informações dos tutores, animais, serviços e valores.
+- Exibe a situação dos pagamentos registrados.
