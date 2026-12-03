@@ -18,6 +18,8 @@ O sistema considera o porte de cada animal para calcular o preço dos serviços,
 
 ## Casos de uso
 
+![Casos de uso](MediaReadme/diagramaCasosDeUso.png)
+
 ### 1. Criar conta de atendente
 
 ![Cadastro de atendente](MediaReadme/CriarContaAtendente.jpg)
