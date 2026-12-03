@@ -73,7 +73,7 @@ O sistema considera o porte de cada animal para calcular o preço dos serviços,
 
 ## Como executar
 
-- Baixe o apk e instala em seu dispositivo Android. Ou:
+- Baixe o apk e instale em seu dispositivo Android. Ou:
 
 1. Abra o projeto em uma IDE compatível com Kotlin e Android.
 2. Aguarde a sincronização das dependências.
