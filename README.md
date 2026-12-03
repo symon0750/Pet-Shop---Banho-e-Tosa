@@ -69,3 +69,13 @@ O sistema considera o porte de cada animal para calcular o preço dos serviços,
 - Apresenta a lista de atendimentos cadastrados.
 - Permite consultar informações dos tutores, animais, serviços e valores.
 - Exibe a situação dos pagamentos registrados.
+
+
+## Como executar
+
+- Baixe o apk e instala em seu dispositivo Android. Ou:
+
+1. Abra o projeto em uma IDE compatível com Kotlin e Android.
+2. Aguarde a sincronização das dependências.
+3. Execute o aplicativo em um emulador ou dispositivo Android.
+4. Utilize as telas de cadastro, login e atendimento para testar os fluxos descritos acima.
