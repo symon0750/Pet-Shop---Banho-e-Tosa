@@ -17,6 +17,7 @@ O sistema considera o porte de cada animal para calcular o preço dos serviços,
 ![Tela inicial do aplicativo](MediaReadme/telaInicial.jpg)
 
 ## Casos de uso
+### Descrições típicas entregues pelo SUAP.
 
 ![Casos de uso](MediaReadme/diagramaCasosDeUso.png)
 
