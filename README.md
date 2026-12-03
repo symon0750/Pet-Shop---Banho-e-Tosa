@@ -73,6 +73,11 @@ O sistema considera o porte de cada animal para calcular o preço dos serviços,
 - Exibe a situação dos pagamentos registrados.
 
 
+## Diagrama de classes
+
+![Diagrama de Classes](MediaReadme/diagramaClasses.png)
+
+
 ## Como executar
 
 - Baixe o apk e instale em seu dispositivo Android. Ou:
