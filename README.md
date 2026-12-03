@@ -2,6 +2,7 @@
 
 **Disciplina:** Análise e Projeto de Sistemas
 
+[Link da atividade]( https://docs.google.com/document/d/1zhT427NNYdlr2pWwrBg7vF6GbaB-6q4t/edit?usp=sharing&ouid=103452248650343185308&rtpof=true&sd=True)  
 **Integrantes:**
 - Symon Mendes
 - Arthur Araújo
@@ -17,9 +18,7 @@ O sistema considera o porte de cada animal para calcular o preço dos serviços,
 ![Tela inicial do aplicativo](MediaReadme/telaInicial.jpg)
 
 ## Casos de uso
-### Descrições típicas entregues pelo SUAP.
-
-[Link da atividade]( https://docs.google.com/document/d/1zhT427NNYdlr2pWwrBg7vF6GbaB-6q4t/edit?usp=sharing&ouid=103452248650343185308&rtpof=true&sd=True) 
+### Descrições típicas entregues pelo SUAP. Documento também no drive.
 
 ![Casos de uso](MediaReadme/diagramaCasosDeUso.png)
 
