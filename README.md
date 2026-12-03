@@ -2,7 +2,8 @@
 
 **Disciplina:** Análise e Projeto de Sistemas
 
-[Link da atividade]( https://docs.google.com/document/d/1zhT427NNYdlr2pWwrBg7vF6GbaB-6q4t/edit?usp=sharing&ouid=103452248650343185308&rtpof=true&sd=True)  
+[Link da atividade]( https://docs.google.com/document/d/1zhT427NNYdlr2pWwrBg7vF6GbaB-6q4t/edit?usp=sharing&ouid=103452248650343185308&rtpof=true&sd=True)
+
 **Integrantes:**
 - Symon Mendes
 - Arthur Araújo
