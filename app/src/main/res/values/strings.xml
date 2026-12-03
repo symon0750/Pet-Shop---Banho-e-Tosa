@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">Pet Shop</string>
+    <string name="system_full_title">Pet Shop – Banho e Tosa</string>
+    <string name="menu_abrir_navegacao">Abrir menu de navegação</string>
+    <string name="menu_fechar_navegacao">Fechar menu</string>
+    <string name="nav_inicio">Início</string>
+    <string name="nav_recebimento">Recebimento</string>
+    <string name="nav_animais">Animais</string>
+    <string name="nav_pagamentos">Pagamentos</string>
+    <string name="nav_atendimentos">Atendimentos registrados</string>
+    <string name="nav_sair">Sair da conta</string>
+    <string name="login_titulo">Pet Shop – Banho e Tosa</string>
+    <string name="login_subtitulo">Acesso exclusivo para atendentes</string>
+    <string name="login_email_label">E-mail</string>
+    <string name="login_senha_label">Senha</string>
+    <string name="login_botao_entrar">Entrar</string>
+    <string name="login_opcao_criar_conta">Criar conta</string>
+    <string name="cadastro_titulo">Criar conta</string>
+    <string name="cadastro_nome_label">Nome completo</string>
+    <string name="cadastro_confirmar_senha_label">Confirmar senha</string>
+    <string name="cadastro_botao_criar">Criar conta</string>
+    <string name="cadastro_voltar_login">Já possui conta? Voltar ao login</string>
+    <string name="pagamento_sucesso_msg">Pagamento realizado com sucesso, volte sempre!</string>
+</resources>

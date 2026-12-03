@@ -1,0 +1,6 @@
+{
+  "name": "Pet Shop",
+  "description": "Sistema de controle de banho e tosa para pet shop com cadastro de atendentes, recebimento de animais, controle de retiradas, pagamento PIX simulado e histórico de atendimentos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
